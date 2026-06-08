@@ -10,10 +10,10 @@ import java.util.Random;
  * Threading Concepts Demonstrated:
  * 1. Thread creation and lifecycle (Thread class, Runnable interface)
  * 2. Synchronization (synchronized blocks and methods)
- * 3. Wait/Notify pattern (producer-consumer problem)
+ * 3. Wait/Notify pattern (producer-consumer problem)`
  * 4. Thread priority (emergency planes get priority)
  * 5. Mutual exclusion (runway, refuel truck)
- * 6. Parallel execution (supplies and refuel run concurrently)
+ * 6. Parallel execution (supplies and refuel run concurrently)`
  * 7. Thread joining (waiting for threads to complete)
  * 
  * Simulation Rules:
